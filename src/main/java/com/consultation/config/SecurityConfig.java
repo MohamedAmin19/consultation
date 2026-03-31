@@ -58,7 +58,7 @@ public class SecurityConfig {
 						.requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
 						.requestMatchers("/api/auth/login").permitAll()
 						.requestMatchers(HttpMethod.POST, "/api/consultations").permitAll()
-						.requestMatchers("/api/health").permitAll()
+						.requestMatchers("/api/health", "/api/ping").permitAll()
 						.requestMatchers("/error").permitAll()
 						.anyRequest().authenticated())
 				.addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);

@@ -14,4 +14,9 @@ public class HealthController {
 	public Map<String, String> health() {
 		return Map.of("status", "UP");
 	}
+
+	@GetMapping("/ping")
+	public Map<String, String> ping() {
+		return Map.of("ping", "pong");
+	}
 }

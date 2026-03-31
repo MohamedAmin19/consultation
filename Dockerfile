@@ -29,6 +29,6 @@ COPY --from=build /app/target/consultation-0.0.1-SNAPSHOT.jar app.jar
 EXPOSE 8080
 
 HEALTHCHECK --interval=30s --timeout=3s --start-period=40s --retries=3 \
-  CMD curl -f http://localhost:${PORT:-8080}/api/health || exit 1
+  CMD curl -f http://localhost:${PORT:-8080}/api/ping || exit 1
 
 ENTRYPOINT ["java", "-jar", "app.jar"]
