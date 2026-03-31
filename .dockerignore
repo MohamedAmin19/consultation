@@ -1,0 +1,11 @@
+target/
+.git
+.gitattributes
+.mvn/wrapper/maven-wrapper.jar
+.idea
+*.iml
+.vscode
+HELP.md
+
+# Do not bake service account into images pushed to a registry; use Render Secret Files + FIREBASE_CREDENTIALS_PATH
+**/firebase-service-account.json
